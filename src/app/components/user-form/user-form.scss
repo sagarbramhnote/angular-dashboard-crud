@@ -1,0 +1,52 @@
+.form-page {
+    padding: 1rem;
+}
+
+.form-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-card {
+    max-width: 720px;
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+label span {
+    display: block;
+    margin-bottom: 0.25rem;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.btn.primary {
+    background: #1976d2;
+    color: #fff;
+    border: 0;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+}

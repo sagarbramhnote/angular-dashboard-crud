@@ -1,0 +1,25 @@
+<div class="form-page">
+  <header class="form-header">
+    <button class="btn" (click)="router.navigate(['/users'])">← Back</button>
+    <h2>{{ id ? 'Edit User' : 'Create User' }}</h2>
+  </header>
+
+  <main class="form-card">
+    <form (ngSubmit)="submit()" #f="ngForm" novalidate>
+      <label>
+        <span>Email</span>
+        <input name="email" [(ngModel)]="user.email" required type="email" />
+      </label>
+
+      <label>
+        <span>Name</span>
+        <input name="name" [(ngModel)]="user.name" required />
+      </label>
+
+      <div class="form-actions">
+        <button type="button" class="btn" (click)="router.navigate(['/users'])">Cancel</button>
+        <button type="submit" class="btn primary" [disabled]="f.invalid">{{ id ? 'Save' : 'Create' }}</button>
+      </div>
+    </form>
+  </main>
+</div>

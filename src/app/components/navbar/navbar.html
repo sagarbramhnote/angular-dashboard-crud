@@ -1,0 +1,11 @@
+<nav class="navbar">
+  <div class="left">My Dashboard</div>
+
+  <div class="right">
+    <!-- Show LOGIN button if no token -->
+    <button *ngIf="!isLoggedIn" (click)="login()">Login</button>
+
+    <!-- Show LOGOUT button if token exists -->
+    <button *ngIf="isLoggedIn" (click)="logout()">Logout</button>
+  </div>
+</nav>

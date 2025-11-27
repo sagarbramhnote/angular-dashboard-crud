@@ -1,0 +1,231 @@
+/* ---------- TABLE WRAPPER ---------- */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  /* Enables scroll on mobile */
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+/* ---------- TABLE DESIGN ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+  /* Prevents column squeeze */
+}
+
+/* ---------- HEADER ---------- */
+thead th {
+  background: #3c1b82;
+  color: white;
+  padding: 14px;
+  text-align: left;
+  font-size: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+/* ----------- ROWS ------------ */
+tbody tr:hover {
+  background: #f5f2ff;
+  /* soft hover */
+}
+
+/* ---------- CELLS ---------- */
+td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+/* ---------- BUTTONS ---------- */
+.action-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  margin-right: 10px;
+  transition: 0.2s;
+}
+
+.action-btn.edit {
+  background: #3c1b82;
+  color: white;
+}
+
+.action-btn.delete {
+  background: #e63946;
+  color: white;
+}
+
+.action-btn:hover {
+  opacity: 0.85;
+}
+
+/* ---------- MOBILE STYLES ---------- */
+@media (max-width: 768px) {
+
+  td,
+  th {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .action-btn {
+    padding: 5px 10px;
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+}
+
+/* ---------- SMALL MOBILE ---------- */
+@media (max-width: 480px) {
+  table {
+    min-width: 450px;
+  }
+}
+
+/* ---------- USERS PAGE ---------- */
+.users-page {
+  padding: 1rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.toolbar h1 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.toolbar-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.search {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  min-width: 200px;
+}
+
+.btn {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 0;
+  cursor: pointer;
+  background: #eee;
+}
+
+.btn.primary {
+  background: #1976d2;
+  color: #fff;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table thead {
+  background: #f7f7f7;
+}
+
+.users-table th,
+.users-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.users-table tbody tr:nth-child(odd) {
+  background: #fff;
+}
+
+.users-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.actions-col {
+  width: 120px;
+  text-align: right;
+}
+
+.icon-btn {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  padding: 0.25rem;
+  margin-left: 0.5rem;
+  color: #333;
+}
+
+.icon-btn.danger {
+  color: #d32f2f;
+}
+
+.skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.skeleton-row {
+  height: 40px;
+  background: linear-gradient(90deg, #eee, #f6f6f6, #eee);
+  border-radius: 6px;
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0
+  }
+
+  100% {
+    background-position: 200px 0
+  }
+}
+
+.empty {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+}
+
+.error {
+  color: #d32f2f;
+  margin-top: 1rem;
+}
+
+@media (max-width: 600px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .actions-col {
+    width: auto;
+    text-align: left;
+  }
+
+  .users-table th:nth-child(1),
+  .users-table td:nth-child(1) {
+    width: 48px;
+  }
+}

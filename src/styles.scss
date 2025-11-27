@@ -1,1 +1,23 @@
-/* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* global styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f6f8fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin-top: 1.5rem;
+}
+
+/* small card style for dashboard */
+.card {
+  border-radius: 0.6rem;
+}
+
+/* form spacing */
+.form-actions {
+  margin-top: 1rem;
+}
